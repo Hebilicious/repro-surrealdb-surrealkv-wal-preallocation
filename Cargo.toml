@@ -1,0 +1,10 @@
+[package]
+name = "repro-surrealdb-surrealkv-wal-preallocation"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+surrealdb-cnf = "4.1.2"
+surrealdb-kvs = "4.1.2"
+surrealdb-kvs-surrealkv = "4.1.2"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
