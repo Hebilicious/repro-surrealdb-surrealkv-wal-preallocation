@@ -37,5 +37,7 @@ FAIL: WAL segment was still preallocated (33587200 bytes >= 1 MiB) despite wal_p
 
 ## Fix
 
+- Upstream issue: https://github.com/surrealdb/surrealdb/issues/7790
+- Upstream PR: https://github.com/surrealdb/surrealdb/pull/7791
 - Fork issue: https://github.com/Hebilicious/surrealdb/issues/1
 - Fork PR: https://github.com/Hebilicious/surrealdb/pull/2
